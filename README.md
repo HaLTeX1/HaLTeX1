@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[https://capsule-render.vercel.app/api?text=Hey Everyone!🕹️&animation=fadeIn&type=waving&color=gradient&height=100](https://capsule-render.vercel.app/api?type=wave&height=300&color=gradient&text=Hey%20Everyone!&textBg=false&reversal=false)"/>
+  <img src="https://capsule-render.vercel.app/api?type=wave&height=300&color=gradient&text=Hey%20Everyone!&textBg=false&reversal=false"/>
 </p>
 
 <!--
